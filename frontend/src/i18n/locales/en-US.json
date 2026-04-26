@@ -1,0 +1,186 @@
+{
+  "nav": {
+    "brand": "HeWang Software",
+    "home": "Home",
+    "cases": "Cases",
+    "capabilities": "Capabilities",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title1": "Technology That Truly",
+    "title2": "Serves Business",
+    "subtitle": "AI-Driven Software Service Provider · From Mobility to Smart Construction · From FinTech to EduTech · From AI Agent to Full-Stack Custom",
+    "ctaCases": "View Cases",
+    "ctaContact": "Contact Us",
+    "trustBadge": "Mobility · Construction · Finance · Education · Energy · AI Agent Ecosystem"
+  },
+  "stats": {
+    "projects": "Projects",
+    "modules": "Microservices",
+    "industries": "Industries",
+    "support": "Support"
+  },
+  "services": {
+    "title": "Our Capabilities",
+    "subtitle": "Full lifecycle software services from requirements to O&M upgrades",
+    "dev": { "title": "Enterprise Dev", "desc": "Spring Cloud microservices, Nacos+Dubbo service governance, high-concurrency design" },
+    "iot": { "title": "IoT", "desc": "Netty/MQTT device connectivity, real-time data collection, firmware OTA" },
+    "ai": { "title": "AI Analytics", "desc": "AI visual recognition (hard hat detection), smart alerts, real-time analysis" },
+    "multi": { "title": "Cross-Platform", "desc": "PC dashboard + WeChat Mini Program + Android/iOS APP + Official Account" },
+    "integrate": { "title": "System Integration", "desc": "Payment/Map/SMS API integration, third-party platform docking" },
+    "ops": { "title": "O&M & Refactor", "desc": "System maintenance, performance optimization, DB migration, long-term support" }
+  },
+  "cases": {
+    "title": "Delivery Cases",
+    "subtitle": "Across mobility, construction, finance, education, energy & AI Agent ecosystem — every case is a testament to HeWang's engineering excellence",
+    "viewDetail": "View Details",
+    "lobster": {
+      "title": "Lobster",
+      "subtitle": "OpenClaw AI Support Team",
+      "desc": "Industry-first fully AI Agent-operated technical support team with intelligent knowledge base + automated diagnostic system, providing 7×24 AI-powered support for the OpenClaw ecosystem",
+      "items": [
+        "Automated problem diagnosis (A-F categories: installation/channel/Agent/performance/security/config)",
+        "AI solution recommendation (semantic search + context-aware, precise match)",
+        "Knowledge base with 5 core docs (FAQ/config templates/tech cases/commands/workflow)",
+        "7+ installed skill packs (browser/calendar/knowledge graph/108-ops/weather/Taobao)",
+        "Performance: <15min response, >90% resolution, >4.5/5.0 satisfaction",
+        "Monthly contribution: 5 new tech cases, continuous knowledge evolution"
+      ],
+      "tech": "AI Agent · Full automation · Continuous learning · OpenClaw ecosystem · 7+ skill packs",
+      "readMore": "Learn More"
+    },
+    "travel": {
+      "title": "BaiCheng 95128",
+      "subtitle": "Taxi Mobility Platform",
+      "desc": "Branded city taxi platform built from scratch. Covers rider app, driver app, admin dashboard, driver training system and IoT device integration (onboard terminal/smart roof light/LED dispatch screen). Full-chain digital mobility solution.",
+      "contract": "Custom taxi platform from scratch",
+      "features": [
+        "Rider APP: booking (normal/scheduled/proxy), real-time billing, payments (Alipay/WeChat Pay), ride sharing, ratings & complaints",
+        "Driver APP: grab orders, smart navigation, heatmap guidance, order mgmt, wallet withdrawal, online training & exams",
+        "Admin dashboard: data screen, real-time monitoring, dispatching, anomaly alerts, operations analytics, driver onboarding",
+        "Billing system: multi-mode pricing, coupon mgmt, dispatch fee mechanism, dynamic pricing",
+        "Customer service: ticket mgmt, complaint handling, live agent console",
+        "Vehicle mgmt: online review, document mgmt, insurance & annual inspection reminders"
+      ],
+      "integrations": "Amap/Tencent Maps · Alipay/WeChat Pay · SMS · IoT terminals · Smart roof lights · LED dispatch screens · Driver training system",
+      "details": [
+        "Rider: booking (normal/scheduled/proxy), multiple routes, driver real-time location tracking",
+        "Driver: heatmap guidance, order efficiency stats, training exam progress",
+        "Admin: driver onboarding review, ride trace replay, revenue settlement",
+        "Analytics: order analysis, revenue stats, driver performance ranking, user profiling",
+        "Training system: course videos, online exams, qualification certification",
+        "IoT device: onboard terminal data upload, smart roof light control, LED screen message push"
+      ]
+    },
+    "smartSite": {
+      "title": "AnChen Smart Site",
+      "subtitle": "Large-scale IoT+AI Platform",
+      "desc": "13+ microservice smart construction site platform covering labor management, tower crane/hoist monitoring, AI video analytics (hard hat/zone/fire detection), environmental monitoring, materials management, and safety/quality closed-loop management.",
+      "contract": "Long-term maintenance (2022-2025) · 13+ microservices",
+      "features": [
+        "Site overview: construction map markers, project Dashboard, real-time data screen, global alert overview",
+        "Labor mgmt: facial recognition attendance, personnel registry, contracts & payroll, blacklist, real-time on-site count",
+        "Equipment monitoring: tower crane/hoist/gantry sensors collecting trajectory/load/height with overload alerts & auto-stop",
+        "AI analytics: hard hat detection, zone intrusion, fire/smoke detection, abnormal behavior (fall/crowd), real-time snapshot alerts",
+        "Video surveillance: Hikvision/Dahua integration, live/playback, PTZ control, recording & storage",
+        "Environmental monitoring: dust/noise/temperature/humidity/weather, auto-alert with sprinkler system linkage",
+        "Safety & quality: inspection records, hazard identification, rectification closure, acceptance reports",
+        "Materials & vehicles: weighbridge (snapshot+data), warehouse mgmt, supplier mgmt, vehicle recognition"
+      ],
+      "tech": "Nacos+Dubbo · Netty IoT · AI Vision · Hikvision/Dahua · Multi-device · Docker",
+      "details": [
+        "Microservice architecture: Nacos registry + Dubbo RPC, 13+ independent deployable services",
+        "IoT connectivity: Netty long-connection for hundreds of devices, MQTT push, millisecond-level data collection",
+        "AI vision: hard hat/zone/fire/fall detection with real-time snapshots and alert push",
+        "Hikvision integration: live/playback/PTZ/recording, Java + C# dual-language Demo",
+        "Open API: seamless admin dashboard, Mini Program, and third-party system integration",
+        "Million-level data: supporting massive tower crane tracks, attendance records, surveillance captures",
+        "Docker containerization: microservice containers + auto start/stop scripts + monitoring, 50%+ O&M cost reduction"
+      ]
+    },
+    "finance": {
+      "title": "TZ Financial Control",
+      "subtitle": "Whitelist Management System",
+      "desc": "Compliance risk control system for a financial holding group. Covers enterprise information mgmt, whitelist admission review, risk assessment & analytics reporting"
+    },
+    "edu": {
+      "title": "KeXiaoXia",
+      "subtitle": "Smart Lab Teaching System",
+      "desc": "Open smart lab teaching system. Includes lab reservation, course & experiment mgmt, student/teacher profiles & attendance, online exams & grading. Completed 30+ core table DB migration."
+    }
+  },
+  "tech": {
+    "title": "Tech Stack",
+    "subtitle": "Mature technology architecture covering the full stack, production-proven at scale",
+    "backend": "Backend",
+    "frontend": "Frontend",
+    "data": "Data Layer",
+    "infra": "Infrastructure",
+    "backendStack": "Spring Boot/Cloud · Nacos · Dubbo · MyBatis · XXL-Job",
+    "frontendStack": "Vue 2/3 · Element UI · Bootstrap 5 · ECharts · Native Mini Program",
+    "dataStack": "MySQL 8.0 · Redis 5.0 · InfluxDB · RabbitMQ · Alibaba Cloud OSS",
+    "infraStack": "Docker · Nginx · Jenkins CI/CD · Netty · MQTT · OpenClaw Agent",
+    "multiNote": "Multi-device: PC dashboard + Mini Program + Android/iOS + IoT + AI Agent ecosystem"
+  },
+  "about": {
+    "title": "About HeWang Software",
+    "desc": "HeWang Software is an AI-driven software service provider offering full lifecycle services from requirements analysis, system design, development to O&M upgrades. Our Lobster team provides cutting-edge AI Agent-powered technical support for the OpenClaw ecosystem.",
+    "whyUs": "Why Choose Us",
+    "reasons": [
+      { "title": "Complete Delivery", "desc": "End-to-end services: requirements, prototyping, development, testing, deployment and support. Full documentation for every project: requirements docs, API docs, user manuals, guides, training videos." },
+      { "title": "Deep Technical Expertise", "desc": "Spring Cloud microservices (13+ modules in production), IoT connectivity (Netty/MQTT, millisecond data), AI vision (hard hat/zone/fire detection), cross-platform (PC/Mini Program/APP), OpenClaw AI Agent ecosystem." },
+      { "title": "Rich Industry Experience", "desc": "Across mobility, construction, finance, education, energy and AI Agent ecosystem. Deep understanding of business logic and compliance requirements in each vertical." },
+      { "title": "Reliable Service", "desc": "Contract protection, clear acceptance criteria. 7×24 remote support. Complete training (manuals + videos + on-site). Long-term maintenance and iteration support." },
+      { "title": "Flexible Engagement", "desc": "New system development. Existing system maintenance, refactoring and upgrades. Project/phase/manpower-based billing. Technical consulting and solution design." }
+    ],
+    "team": "Our Team",
+    "teamDesc": "Senior engineers with years of enterprise project experience, capable of complex system architecture design, AI Agent-assisted development workflows, and AI-driven technical support (Lobster team)",
+    "teamSkills": [
+      { "icon": "☕", "name": "Java / Spring Cloud", "desc": "Backend backbone, microservices in production" },
+      { "icon": "🖼️", "name": "Vue / Element UI / Mini Program", "desc": "Front-end cross-platform coverage" },
+      { "icon": "🔌", "name": "IoT / Netty / MQTT", "desc": "Device connectivity & real-time comms" },
+      { "icon": "👁️", "name": "AI Vision Analytics", "desc": "Hard hat/zone/fire detection" },
+      { "icon": "🐳", "name": "Docker / Jenkins", "desc": "CI/CD automation & containerization" },
+      { "icon": "🤖", "name": "AI Agent / OpenClaw", "desc": "Cutting-edge AI support ecosystem" }
+    ]
+  },
+  "contact": {
+    "pageTitle": "Contact Us",
+    "pageSubtitle": "Let technology truly serve your business. We look forward to working with you.",
+    "form": {
+      "title": "Send a Message",
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent! We'll reply as soon as possible.",
+      "error": "Failed to send. Please try again or email us directly."
+    },
+    "info": {
+      "title": "Contact Info",
+      "email": "Email",
+      "phone": "Phone",
+      "workHours": "Work Hours"
+    },
+    "workHoursText": "Mon-Fri 9:00-18:00 CST",
+    "tip": "Messages outside work hours will be handled promptly."
+  },
+  "footer": {
+    "brand": "HeWang Software",
+    "tagline": "Technology That Truly Serves Business",
+    "nav": "Navigation",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "agreement": "Terms of Service",
+    "contact": "Contact",
+    "copyright": "© 2026 HeWang Software. All rights reserved.",
+    "aiNote": "AI-Driven Software Service Provider"
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "getStarted": "Get Started"
+  }
+}
